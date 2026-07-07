@@ -31,8 +31,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Solution](https://your-solution-url.com)
-- Live Site URL: [Live Site](https://your-live-site-url.com)
+- Solution URL: [Solution](https://www.frontendmentor.io/solutions/social-links-preview-fAVClhEQQc)
+- Live Site URL: [Live Site](https://meluxolomchunu524-commits.github.io/Social-Links-Profile/)
 
 ## My process
 
